@@ -5,9 +5,8 @@ git remote show origin
 git remote set-url origin https://github.com/libricosdev/libricos.git
 ```
  
-Pregunta siempre pass hacer la siguiente línea:
-https://deepakpk.medium.com/git-push-always-asking-username-and-password-e4d5d12b
-Descodificar pass con caracteres especiales: https://www.url-encode-decode.com/
+> Si pregunta siempre pass mirar esta solución: https://deepakpk.medium.com/git-push-always-asking-username-and-password-e4d5d12b
+> Descodificar pass con caracteres especiales: https://www.url-encode-decode.com/
 
 ```console
 git remote set-url origin https://username:password@github.com/libricosdev/libricos.git
@@ -15,16 +14,16 @@ git remote -v
 ```
 
 * Copy paste de JIRA tras crear rama para traerla a la consola:
-
-    * git fetch && git checkout feature/test-borrar-jesus
+```console 
+git fetch && git checkout feature/test-borrar-jesus
+```
 
 * Resolución de conflictos de Rafa (resolver siempre en nuestro equipo local):
-
-    * $ git checkout la_rama_que_tiene_conflicto
-
-    * $ git fetch
-
-    * $ git merge --no-ff origin/dev
+```console
+git checkout la_rama_que_tiene_conflicto
+git fetch
+git merge --no-ff origin/dev
+```
 
         * Hace el merge y te dice el fichero (o ficheros) con conflictos (también puedes verlos con git status). Estos ficheros aparecen en color rojo en el phpStorm. Editas esos ficheros y los añades (git add).
 
